@@ -7,7 +7,7 @@
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
     <meta name="theme-color" content="#eef8f5" />
-    <meta name="description" content="芦屋市の町名・町域を、町名入り全域図と漢字・読み仮名検索で見て、探して、覚えられる個人制作の学習サイトです。">
+    <meta name="description" content="芦屋市の町名・町域を、8小学校区の地図・町名検索・クイズで見て、探して、覚えられる個人制作の学習サイトです。">
     <link rel="canonical" href="https://kussoon.com/ashiya/" />
     <title>芦屋市の町名を地図で覚える｜Kussoon</title>
     <style>
@@ -37,7 +37,7 @@
         text-align: center;
       }
       h1 {
-        font-size: clamp(27px, 7vw, 38px);
+        font-size: clamp(19px, 5.9vw, 38px);
         line-height: 1.2;
         color: #175e62;
         margin: 6px 0;
@@ -240,30 +240,12 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
             ><span class="arrow" aria-hidden="true">›</span>
           </a>
         </section>
-        <section class="section">
-          <div class="section-head">地図で確認｜ほかの見方</div>
-          <div class="grid two">
-            <a class="card feature" href="town-search.html" data-umami-event="ashiya-town-search-click">
-              <span class="icon">🔍</span
-              ><span class="text"
-                ><strong>町名から場所を探す</strong
-                ><small>漢字・読み仮名から検索して位置を確認</small></span
-              ><span class="arrow" aria-hidden="true">›</span></a
-            >
-            <a class="card feature" href="https://kussoon.com/maps/unified-bread-map.html" data-umami-event="ashiya-bakery-click">
-              <span class="icon">🥖</span
-              ><span class="text"
-                ><strong>阪神間 パン屋マップ</strong
-                ><small>西宮・芦屋・尼崎・宝塚・伊丹の5市を掲載</small></span
-              ><span class="arrow" aria-hidden="true">›</span>
-            </a>
-          </div>
-        </section>
-      </nav>
-      <p class="upcoming">
-        クイズなどの学習機能は今後追加予定です。現在は、全域図と町名検索をご利用いただけます。
-      </p>
-      <p class="note">
+        <section class="section"><div class="section-head">町名をすぐ検索</div><form action="town-search.html" style="display:flex;gap:6px"><input type="search" name="q" required aria-label="町名・読み仮名・郵便番号" placeholder="町名・読み仮名・郵便番号" style="min-width:0;flex:1;border:1px solid #88bbb0;border-radius:12px;padding:12px;font-size:16px"><button style="border:none;background:#09695e;color:white;border-radius:12px;padding:12px;font-weight:bold">検索する</button></form></section><section class="section"><div class="section-head">通常モード｜地域から覚える</div><div class="grid two"><a class="card feature" href="community-map-quiz.html"><span class="icon">🧭</span><span class="text"><strong>8小学校区の場所を覚える</strong><small>校区名から場所を当てる</small></span><span class="arrow">›</span></a><a class="card feature" href="community-select.html"><span class="icon">🏠</span><span class="text"><strong>小学校区ごとに町名を覚える</strong><small>学習地図と2種類のクイズ</small></span><span class="arrow">›</span></a></div></section>
+<section class="section"><div class="section-head">通常モード｜全域クイズ</div><div class="grid two"><a class="card feature" href="full-location-quiz.html"><span class="icon">📍</span><span class="text"><strong>町名から場所を当てる</strong><small>芦屋市全59町を地図で回答</small></span><span class="arrow">›</span></a><a class="card feature" href="full-name-quiz.html"><span class="icon">✨</span><span class="text"><strong>光った町名を当てる</strong><small>4つの選択肢から回答</small></span><span class="arrow">›</span></a></div></section>
+<section class="section"><div class="section-head">マニアックモード｜もっと詳しく</div><div class="grid two"><a class="card feature" href="maniac/index.html"><span class="icon">🔥</span><span class="text"><strong>読みと郵便番号で覚える</strong><small>全町の一覧と4種類のクイズ</small></span><span class="arrow">›</span></a></div></section>
+<section class="section"><div class="section-head">地図で確認｜ほかの見方</div><div class="grid two"><a class="card feature" href="town-search.html"><span class="icon">🔍</span><span class="text"><strong>町名から場所を探す</strong><small>漢字・読み仮名・郵便番号で検索</small></span><span class="arrow">›</span></a><a class="card feature" href="all-area-transport.html"><span class="icon">🛣️</span><span class="text"><strong>交通入り全域図</strong><small>鉄道・駅・主な道路を確認</small></span><span class="arrow">›</span></a><a class="card feature" href="all-area.html"><span class="icon">⬜</span><span class="text"><strong>白地図で町名を確認</strong><small>気になる町をタップ</small></span><span class="arrow">›</span></a></div></section>
+<section class="section"><div class="section-head">暮らしの地図</div><div class="grid two"><a class="card feature" href="/maps/unified-sweets-map.html"><span class="icon">🍰</span><span class="text"><strong>阪神間 お菓子マップ</strong><small>芦屋市を含む阪神間の5市</small></span><span class="arrow">›</span></a><a class="card feature" href="/maps/unified-bread-map.html"><span class="icon">🥖</span><span class="text"><strong>阪神間 パン屋マップ</strong><small>芦屋市を含む阪神間の5市</small></span><span class="arrow">›</span></a></div></section>
+</nav><p class="note">
         このサイトでは芦屋市の59町名を掲載しています。全域図では、離れた区域を持つ町名も一つの町名として扱います。
       </p>
       <nav class="site-links" aria-label="サイト共通案内">
@@ -273,9 +255,9 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
         <a href="/terms/">利用上の注意</a>
       </nav>
       <footer>
-        Ver. 0.3.3<br />© KUSSOON 2026 All Rights Reserved.
+        Ver. 1.0.0<br />© KUSSOON 2026 All Rights Reserved.
       </footer>
     </main>
   <script defer src="/common/site-footer.js"></script>
-</body>
+<script>document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();location.href='town-search.html#q='+encodeURIComponent(e.target.elements.q.value.trim())})</script></body>
 </html>

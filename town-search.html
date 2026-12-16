@@ -8,7 +8,7 @@
     />
     <meta
       name="description"
-      content="芦屋市の町名を漢字や読み仮名から検索し、地図上の位置を確認できる学習ページです。"
+      content="芦屋市の町名を漢字・読み仮名・郵便番号から検索し、地図上の位置を確認できる学習ページです。"
     />
     <link rel="canonical" href="https://kussoon.com/ashiya/town-search.html" />
     <title>町名から場所を探す｜芦屋市の町名を地図で覚える</title>
@@ -314,9 +314,9 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
     <main class="page">
       <a class="back" href="index.html">← 芦屋市トップへ</a>
       <h1>町名から場所を探す</h1>
-      <p class="subtitle">🔍 漢字・読み仮名で検索</p>
+      <p class="subtitle">🔍 漢字・読み仮名・郵便番号で検索</p>
       <section class="search-card">
-        <label for="townSearch">町名の一部を入力してください</label>
+        <label for="townSearch">町名・読み仮名・郵便番号を入力</label>
         <div class="search-row">
           <input
             id="townSearch"
@@ -324,7 +324,7 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
             inputmode="search"
             enterkeyhint="search"
             autocomplete="off"
-            placeholder="例：浜、あし"
+            placeholder="例：浜、あし、659-0067"
             aria-controls="results"
             aria-describedby="status"
           /><button id="clear" type="button" aria-label="検索文字を消す" hidden>
@@ -333,7 +333,7 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
         </div>
         <div class="results-window">
           <div id="status" role="status" aria-live="polite">
-            漢字または読み仮名を1文字以上入力してください。
+            町名・読み仮名・郵便番号を1文字以上入力してください。
           </div>
           <ul id="results" aria-label="町名の検索候補"></ul>
         </div>
@@ -631,12 +631,12 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
             </path>
             <path
               class="town"
-              data-name="朝日ヶ丘町"
+              data-name="朝日ケ丘町"
               d="M746.7,679.1L746.7,685.7L747.1,695.8L747.0,701.1L747.4,708.5L746.0,713.8L743.9,721.5L743.4,722.1L735.7,725.6L735.9,726.2L737.9,730.7L740.2,735.2L742.5,739.8L742.6,740.2L742.7,743.3L742.8,746.2L743.3,749.6L744.7,754.6L745.5,757.1L746.4,760.0L746.5,760.3L747.5,764.7L749.0,770.5L749.3,772.1L749.3,776.8L749.7,783.1L749.8,786.4L750.0,790.2L750.1,793.5L745.2,791.3L742.3,789.8L739.7,788.5L736.5,786.7L733.9,785.4L731.6,784.3L729.1,783.4L728.2,783.0L727.2,782.9L725.7,782.9L724.2,783.0L721.2,783.2L720.1,783.2L716.9,783.3L712.9,783.6L709.8,783.7L706.1,783.7L704.1,783.7L698.3,784.1L691.1,784.2L681.1,784.6L680.5,784.7L676.8,784.7L673.5,784.1L670.3,783.5L666.8,783.0L658.0,780.2L656.3,779.6L645.9,775.9L638.3,773.8L636.6,773.3L634.9,772.8L633.0,771.8L632.4,771.5L631.6,771.1L630.3,770.4L628.9,769.6L626.2,767.4L626.1,767.3L624.7,766.2L622.8,764.4L622.8,764.4L620.6,762.5L619.5,761.5L616.7,759.0L615.7,758.1L614.5,757.1L611.8,754.6L611.6,754.4L609.9,752.9L609.3,752.1L609.1,751.9L607.9,750.5L607.2,749.1L605.5,746.9L603.9,744.0L602.8,742.2L601.6,739.9L600.5,737.5L600.4,737.2L600.2,736.9L598.8,735.0L597.7,733.3L596.6,732.1L596.1,731.6L596.0,731.5L595.0,731.1L594.7,731.0L594.1,730.8L593.1,730.5L592.3,730.3L591.7,730.3L590.5,730.3L591.5,727.5L593.0,723.5L583.4,704.5L582.1,702.4L580.8,700.7L580.2,699.9L579.8,699.4L579.7,699.3L584.4,696.8L589.8,693.9L596.6,690.4L602.1,688.3L607.3,686.1L611.3,684.4L620.6,680.5L628.5,677.2L631.3,676.0L642.3,671.1L653.6,666.4L658.9,663.9L669.2,659.3L665.7,653.4L663.9,649.8L661.6,640.8L663.5,636.3L663.5,634.0L662.8,632.4L661.9,631.3L659.5,630.7L655.6,622.0L658.0,619.8L653.4,614.4L649.5,608.5L655.9,604.2L658.0,606.6L662.1,607.9L668.4,611.5L671.4,613.7L673.6,616.5L676.1,620.5L678.8,621.9L683.7,623.2L690.5,624.7L697.0,626.7L700.2,627.8L704.7,631.0L708.0,634.4L709.8,637.9L709.3,641.0L709.2,641.8L709.2,647.2L710.8,647.3L711.6,647.4L713.4,647.9L715.2,649.1L716.4,650.5L717.4,652.0L718.0,653.2L718.5,654.4L719.5,656.3L720.3,658.0L724.3,667.1L727.5,673.9L728.0,675.1L728.9,676.8L729.9,678.8L730.7,680.3L731.4,681.0L733.1,682.5L735.5,683.7L736.7,684.3L738.7,684.3L740.4,683.7L742.6,682.5L746.7,679.1Z"
               tabindex="0"
-              aria-label="朝日ヶ丘町"
+              aria-label="朝日ケ丘町"
             >
-              <title>朝日ヶ丘町</title>
+              <title>朝日ケ丘町</title>
             </path>
             <path
               class="town"
@@ -912,7 +912,7 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
         <a href="/terms/">利用上の注意</a>
       </nav>
       <footer class="footer">
-        Ver. 0.3.0<br />© KUSSOON 2026 All Rights Reserved.
+        Ver. 1.0.0<br />© KUSSOON 2026 All Rights Reserved.
       </footer>
     </main>
     <script>
@@ -947,7 +947,7 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
           { name: "新浜町", reading: "にいはまちょう" },
           { name: "春日町", reading: "かすがちょう" },
           { name: "月若町", reading: "つきわかちょう" },
-          { name: "朝日ヶ丘町", reading: "あさひがおかちょう" },
+          { name: "朝日ケ丘町", reading: "あさひがおかちょう" },
           { name: "東山町", reading: "ひがしやまちょう" },
           { name: "東芦屋町", reading: "ひがしあしやちょう" },
           { name: "松ノ内町", reading: "まつのうちちょう" },
@@ -991,9 +991,10 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
         selected = null,
         flash = null,
         suppress = false;
+      const codes={"茶屋之町": "6590067", "大桝町": "6590066", "公光町": "6590065", "川西町": "6590072", "津知町": "6590075", "竹園町": "6590055", "精道町": "6590064", "浜芦屋町": "6590054", "平田北町": "6590073", "伊勢町": "6590052", "松浜町": "6590053", "平田町": "6590074", "打出小槌町": "6590028", "宮塚町": "6590062", "若宮町": "6590027", "宮川町": "6590063", "浜町": "6590025", "西蔵町": "6590026", "呉川町": "6590051", "春日町": "6590021", "打出町": "6590022", "南宮町": "6590024", "大東町": "6590023", "剱谷": "6590001", "奥山": "6590002", "奥池町": "6590003", "奥池南町": "6590004", "山手町": "6590096", "山芦屋町": "6590082", "東芦屋町": "6590095", "西山町": "6590083", "三条町": "6590087", "大原町": "6590092", "船戸町": "6590093", "松ノ内町": "6590094", "月若町": "6590084", "西芦屋町": "6590085", "三条南町": "6590086", "上宮川町": "6590061", "業平町": "6590068", "前田町": "6590071", "清水町": "6590076", "六麓荘町": "6590011", "岩園町": "6590013", "翠ケ丘町": "6590014", "親王塚町": "6590016", "楠町": "6590015", "朝日ケ丘町": "6590012", "東山町": "6590091", "若葉町": "6590041", "緑町": "6590042", "潮見町": "6590043", "陽光町": "6590034", "海洋町": "6590035", "南浜町": "6590037", "涼風町": "6590036", "新浜町": "6590031", "浜風町": "6590032", "高浜町": "6590033"};
       function norm(v) {
         return String(v || "")
-          .normalize("NFKC")
+          .normalize("NFKC").replace(/ヶ/g,"ケ").replace(/剣/g,"剱").replace(/[〒ー‐－-]/g,"")
           .trim()
           .toLowerCase()
           .replace(/[ァ-ヶ]/g, (c) =>
@@ -1059,11 +1060,11 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
         results.replaceChildren();
         if (!q) {
           status.textContent =
-            "漢字または読み仮名を1文字以上入力してください。";
+            "町名・読み仮名・郵便番号を1文字以上入力してください。";
           return;
         }
         const hits = data.filter(
-          (t) => norm(t.name).includes(q) || norm(t.reading).includes(q),
+          (t) => norm(t.name).includes(q) || norm(t.reading).includes(q) || codes[t.name].includes(q),
         );
         status.textContent = hits.length
           ? `${hits.length}件の候補があります。`
@@ -1078,7 +1079,7 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
           n.className = "candidate-name";
           n.textContent = t.name;
           r.className = "candidate-reading";
-          r.textContent = `（${t.reading}）`;
+          r.textContent = `（${t.reading}）〒${codes[t.name].slice(0,3)}-${codes[t.name].slice(3)}`;
           b.append(n, r);
           b.onclick = () => choose(t);
           li.append(b);
@@ -1201,6 +1202,8 @@ window.kussoonUmamiBeforeSend = function (type, payload) {
       svg.addEventListener("pointercancel", end);
       draw();
       window.addEventListener("resize", draw);
+      const initial=new URLSearchParams(location.hash.slice(1)||location.search).get('q');
+      if(initial){input.value=initial;render();if(results.children.length===1)results.querySelector("button").click()}
     </script>
   </body>
 </html>
